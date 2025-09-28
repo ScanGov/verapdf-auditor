@@ -1,0 +1,23 @@
+{
+  "name": "pdf-audit-api",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.cjs",
+    "list": "pm2 list",
+    "stop": "pm2 stop pdf-audit-api",
+    "logs": "pm2 logs pdf-audit-api",
+    "delete": "pm2 delete pdf-audit-api",
+    "dev": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "pm2": "^6.0.13"
+  }
+}
